@@ -1,0 +1,1 @@
+public class Appointment extends CareRecord { public Appointment(String[] v){super(v);} @Override public String summary(){return "Appointment " + value(0) + " — pet " + value(1) + ", " + value(2) + " " + value(3);} }

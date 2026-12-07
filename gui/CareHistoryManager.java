@@ -1,0 +1,1 @@
+public class CareHistoryManager extends RecordManager { public CareHistoryManager(FileManager f){super(f,"care_history.txt","HIS",new String[]{"History ID","Pet ID","Date","Activity type","Description","Veterinarian"},PetCareHistory::new,false);} }

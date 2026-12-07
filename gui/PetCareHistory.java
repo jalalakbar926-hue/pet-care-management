@@ -1,0 +1,1 @@
+public class PetCareHistory extends CareRecord { public PetCareHistory(String[] v){super(v);} @Override public String summary(){return "History " + value(0) + " — pet " + value(1) + ", " + value(3);} }

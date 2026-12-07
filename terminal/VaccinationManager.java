@@ -1,0 +1,1 @@
+public class VaccinationManager extends RecordManager { public VaccinationManager(FileManager f){super(f,"vaccinations.txt","VAC",new String[]{"Record ID","Pet ID","Vaccine name","Vaccination date","Next vaccination date","Veterinarian"},Vaccination::new,false);} }

@@ -1,0 +1,1 @@
+public class AppointmentManager extends RecordManager { public AppointmentManager(FileManager f){super(f,"appointments.txt","APT",new String[]{"Appointment ID","Pet ID","Pet name","Appointment date","Appointment time","Reason","Veterinarian"},Appointment::new,false);} }

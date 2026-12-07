@@ -1,0 +1,1 @@
+public class PetProfileManager extends RecordManager { public PetProfileManager(FileManager f){super(f,"pets.txt","PET",new String[]{"Pet ID","Pet name","Animal type","Breed","Age","Gender","Color","Weight","Owner name","Phone","Email"},Pet::new,true);} }
